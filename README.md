@@ -1,5 +1,5 @@
 # Follow Up Tracker
-A lightweighr web app for managing conversations, relationships, and next steps. Built to help users remember who they talked to, what they discussed, and when to follow up; without the overhead of a full CRM.
+A lightweight web app for managing conversations, relationships, and next steps. Built to help users remember who they talked to, what they discussed, and when to follow up; without the overhead of a full CRM.
 
 ## Description
 Follow Up tracker us a simple React application for logging conversations and tracking follow-ups across personal and professional contexts. Instead of focusing on analytics, Follow Up Tracker focuses on continuity so conversations don't fall through the cracks.
